@@ -62,7 +62,7 @@ jobs:
     needs: build
     steps:
     - name: Download all artifacts
-      uses: actions/download-artifact@v4
+      uses: actions/download-artifact@v5
       with:
         path: pyarrow_wheels
         pattern: pyarrow-wheels-*
